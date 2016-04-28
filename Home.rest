@@ -47,7 +47,7 @@ Options
 
 Examples
 `````````
-Different examples are shown below::
+.. code-block:: yaml
    
         - name: For single port 22 open for incoming and outgoing (both input and output)                                
    	  security: portlist="22"                                                                                       
