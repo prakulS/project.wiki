@@ -1,0 +1,63 @@
+S#ecurity - Firewall handler for redhat/centos
+++++++++++++++++++++++++++++++++++++++++++++++
+
+.. contents::
+
+Synopsis
+````````
+S#ecurity is a module for adding firewall rules in any machine irrespective of OS version(Redhat/Centos 6,7 or Ubuntu/Debian). And added rules will be refelected after running handler for firewall.
+
+Requirements
+````````````
+* Running of handler or reload the firewall service manually
+* Handler For Centos/Redhat 6:  
+         service: name=iptables state=started
+* Handler For Centos/Redhat 7:	
+         service: name=firewalld state=restarted
+* Handler For Ubuntu/Debian:
+         shell: iptables-restore /etc/iptables/rules.v4 **or** service: name=iptables-persistent state=restarted
+
+Options
+````````
++------------+------------+-----------+------------+---------------------------------------------+
+| parameter  |   required |  default  |   choices  | 	      	    comments                     | 
++============+============+===========+============+=============================================+ 
+|  portlist  |     yes    |           |  port no.  | like 22 or 22,33,23 or 22:25 for range      |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  protocol  |     no     |    tcp    |any protocol| type of protocol (tcp, udp, icmp etc)       |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  policy    |     no     |    all    | - input    | input for allowing ports for input direction|
+|            |            |           | - output   | only. But as in Centos 7 there is no such   |
+|            |            |           | - forward  | concept of policy in place of that zone is  |
+|            |            |           | - all      | used                                        |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  zone      |     no     |   public  |  any zone  | For centos 7 only, if having some           |
+|            |            |           |  available | other zone active than provide name of      |
+|            |            |           |            | that zone                                   |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  destlist  |     no     |   None    |  any IP    | like 192.16.32.1 or 192.16.32.1,192.16.32.2 |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  target    |     no     |  ACCEPT   |- ACCEPT    | whether to add rule for accepting,rejecting | 
+|            |            |           |- REJECT    | or forwarding particular rule               |
+|            |            |           |- DROP      |                                             |
++------------+------------+-----------+------------+---------------------------------------------+ 
+|  interface |     no     |    None   | system     | like eth0, lo etc                           |
+|            |            |           | interfaces |                                             |
++------------+------------+-----------+------------+---------------------------------------------+ 
+
+Examples
+`````````
+   +---------------------------------------------------------------------------------------------------------------------+
+   |     - name: For single port 22 open for incoming and outgoing (both input and output)                               | 
+   |	  security: portlist="22"                                                                                        |
+   |                                                                                                                     |
+   |     - name: For list of port 22,80,444 open incoming and outgoing for particular destination                        |
+   |	  security: portlist="22,80,444" destlist="192.168.1.10"                                                         |
+   |                                                                                                                     |
+   |     - name: For list of port 22,80,444 open for particular destination in input direction(not for centos 7) only for|
+   |       udp protocol                                                                                                  |
+   |	  security: portlist="22,80,444" protocol="udp"  destlist="192.168.1.10" policy="input"                          |
+   |                                                                                                                     |
+   |     - name: For single port 80 closed for all destinationis only for tcp protocol                                   |
+   |       security: portlist="80" protocol="tcp" target="DROP"                                                          |
+   +---------------------------------------------------------------------------------------------------------------------+
