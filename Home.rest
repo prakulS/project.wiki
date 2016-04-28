@@ -11,7 +11,7 @@ Requirements
 ````````````
 * Running of handler or reload the firewall service manually
 * Handler For Centos/Redhat 6:  
-         service: name=iptables state=started
+         service: name=iptables state=restarted
 * Handler For Centos/Redhat 7:	
          service: name=firewalld state=restarted
 * Handler For Ubuntu/Debian:
