@@ -15,7 +15,8 @@ Requirements
 * Handler For Centos/Redhat 7:	
          service: name=firewalld state=restarted
 * Handler For Ubuntu/Debian:
-         shell: iptables-restore /etc/iptables/rules.v4 **or** service: name=iptables-persistent state=restarted
+         shell: iptables-restore /etc/iptables/rules.v4 **or** 
+         service: name=iptables-persistent state=restarted
 
 Options
 ````````
