@@ -47,17 +47,18 @@ Options
 
 Examples
 `````````
-   +---------------------------------------------------------------------------------------------------------------------+
-   |     - name: For single port 22 open for incoming and outgoing (both input and output)                               | 
-   |	  security: portlist="22"                                                                                        |
-   |                                                                                                                     |
-   |     - name: For list of port 22,80,444 open incoming and outgoing for particular destination                        |
-   |	  security: portlist="22,80,444" destlist="192.168.1.10"                                                         |
-   |                                                                                                                     |
-   |     - name: For list of port 22,80,444 open for particular destination in input direction(not for centos 7) only for|
-   |       udp protocol                                                                                                  |
-   |	  security: portlist="22,80,444" protocol="udp"  destlist="192.168.1.10" policy="input"                          |
-   |                                                                                                                     |
-   |     - name: For single port 80 closed for all destinationis only for tcp protocol                                   |
-   |       security: portlist="80" protocol="tcp" target="DROP"                                                          |
-   +---------------------------------------------------------------------------------------------------------------------+
+Different examples are shown below::
+   
+        - name: For single port 22 open for incoming and outgoing (both input and output)                                
+   	  security: portlist="22"                                                                                       
+                                                                                                                        
+        - name: For list of port 22,80,444 open incoming and outgoing for particular destination                        
+   	  security: portlist="22,80,444" destlist="192.168.1.10"                                                        
+                                                                                                                        
+        - name: For list of port 22,80,444 open for particular destination in input direction(not for centos 7) only for
+          udp protocol                                                                                                  
+   	  security: portlist="22,80,444" protocol="udp"  destlist="192.168.1.10" policy="input"                         
+                                                                                                                        
+        - name: For single port 80 closed for all destinationis only for tcp protocol                                   
+          security: portlist="80" protocol="tcp" target="DROP"                                                          
+   
