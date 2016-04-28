@@ -1,5 +1,5 @@
-S#ecurity - Firewall handler for redhat/centos
-++++++++++++++++++++++++++++++++++++++++++++++
+S#ecurity - Firewall handler for redhat/centos/Ubuntu/Debian
+=========================================
 
 .. contents::
 
