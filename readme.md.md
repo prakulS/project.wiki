@@ -23,11 +23,11 @@ This playbook can be run on any existing or new hardware for deploying hadoop.
 
 
 # Installation
-* For install Hadoop: **ansible-playbook -i hosts site.yml -u <USER> -k --ask-vault-pass**  
+* For install Hadoop: **ansible-playbook -i hosts site.yml -u `<USER>` -k --ask-vault-pass**  
 Password for vault is: **vault**
 
 # Accessing Ambari/Cloudera
 After installation of manager, you can see the progress of installation of hadoop component by accessing its interface.
-* for Ambari GUI: go to <Master-ip>:8080
-* for Cloudera GUI: go to <Master-ip>:7180  
+* for Ambari GUI: go to `<Master-ip>`:8080
+* for Cloudera GUI: go to `<Master-ip>`:7180  
 **credentials: admin/admin**
