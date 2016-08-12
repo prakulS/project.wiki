@@ -20,7 +20,7 @@ This playbook can be run on any existing or new hardware for deploying hadoop.
 
 # Configuration
 * For running playbook,you need to configure group_vars/all and hosts file only.
-* For more details about hosts and group_vars/all file see hosts.md and all_vars.md
+* For more details about hosts and group_vars/all file see [hosts.md](https://github.com/prakulS/project/wiki/hosts.md) and [all_vars.md](https://github.com/prakulS/project/wiki/all_vars.md)
 
 
 # Installation
