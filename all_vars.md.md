@@ -57,7 +57,7 @@ The following table will describe all the variables:
 |     BI_VER    | BI major version; ex: 4.2                                                                                                              |
 |   BI_IOP_VER  | BI IOP version; ex: 1.2                                                                                                                |
 |    BI_REPO    | Base URL of BI repo, if domain is local; ex: https://ibm-open-platform.ibm.com/repos/IOP/rhel/7/x86_64/4.2.x/Updates/4.2.0.0_20160721/ |
-| BI_UTILS_REPO | ase URL of BI IOP utils repo, if domain is local; ex: https://ibm-open-platform.ibm.com/repos/IOP-UTILS/rhel/7/x86_64/1.2/             |
+| BI_UTILS_REPO | Base URL of BI IOP utils repo, if domain is local; ex: https://ibm-open-platform.ibm.com/repos/IOP-UTILS/rhel/7/x86_64/1.2/             |
 
 ### passwords.yml  
 
