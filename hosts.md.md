@@ -4,7 +4,8 @@ This file list the IP address of all hosts, over which you want to install hadoo
 
 ### Ambari_hosts
 * List of hosts which will be required for installing hadoop cluster of hortanworks or BigInsights over ambari.  
-* By default, all services will be installed randomly on the nodes and all clients will be installed on each node. If you want to specify namenode or resource manager services explicitly on some specific node than define the optional variable for that service as shown in below table:
+* By default, all services will be installed randomly on the nodes and all clients will be installed on each node. If you want to specify namenode or resource manager services explicitly on some specific node than define the optional variable for that service as shown in below table:  
+
 |          Variable          |                                                 Description                                                 | Required |
 |:--------------------------:|:-----------------------------------------------------------------------------------------------------------:|:--------:|
 |         ODP_hadoop         | List of all nodes of hadoop cluster                                                                         | Yes      |
