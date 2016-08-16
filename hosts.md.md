@@ -1,6 +1,6 @@
 # Hosts
 
-This file list the IP address of all host, over which you want to install hadoop cluster. The host file is divided into two section: one for Ambari hadoop installation for HDP or BI and another one for Cloudera hadoop.
+This file list the IP address of all hosts, over which you want to install hadoop cluster. The host file is divided into two section: one for Ambari hadoop installation for HDP or BI and another one for Cloudera hadoop.
 
 ### Ambari_hosts
 * List of hosts which will be required for installing hadoop cluster of hortanworks or BigInsights over ambari.  
