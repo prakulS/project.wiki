@@ -39,7 +39,7 @@ The following table will describe all the variables:
 |    AMBARI_REPO    | Base URL of Ambari repo; ex: http://public-repo-1.hortonworks.com/ambari/centos6/2.x/updates/2.2.1.0                         |
 |      LOG_DIR      | Log dir for all services; ex: /var/log                                                                                       |
 | DATANODE_DATA_DIR | Data dir of datanodes; ex: /data/hadoop/                                                                                     |
-|      JAVA_URL     | URL of Java tar if you want to install a particular version of JDK or domain is local; ex: http://www.oracle.com/java/jdk-7u71-linux-x64.tar.gz |
+|      JAVA_URL     | URL of Java tar only when domain is local; ex: http://www.oracle.com/java/jdk-7u71-linux-x64.tar.gz |
 
 * Variables need to be changed only for Hortanworks when flavour is hdp  
 
