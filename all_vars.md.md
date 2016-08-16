@@ -48,7 +48,7 @@ The following table will describe all the variables:
 |     HDP_VER    | HDP major version; ex: 2.4                                                                                               |
 |  HDP_UTILS_VER | HDP utils version; ex: 1.1.0.20                                                                                          |
 |    HDP_REPO    | Base URL of HDP repo, if domain is local; ex: http://public-repo-1.hortonworks.com/HDP/centos7/2.x/updates/2.4.0.0       |
-| HDP_UTILS_REPO | ase URL of HDP utils repo, if domain is local; ex: http://public-repo-1.hortonworks.com/HDP-UTILS-1.1.0.20/repos/centos7 |
+| HDP_UTILS_REPO | Base URL of HDP utils repo, if domain is local; ex: http://public-repo-1.hortonworks.com/HDP-UTILS-1.1.0.20/repos/centos7 |
 
 * Variables need to be changed only for BigInsights when flavour is bi  
 
