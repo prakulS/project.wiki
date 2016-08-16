@@ -41,7 +41,7 @@ The following table will describe all the variables:
 | DATANODE_DATA_DIR | Data dir of datanodes; ex: /data/hadoop/                                                                                     |
 |      JAVA_URL     | URL of Java tar only when domain is local; ex: http://www.oracle.com/java/jdk-7u71-linux-x64.tar.gz |
 
-* Variables need to be changed only for Hortanworks when flavour is hdp  
+* Variables need to be changed only for Hortonworks when flavour is hdp  
 
 |    Variable    |                                                        Description                                                       |
 |:--------------:|:------------------------------------------------------------------------------------------------------------------------:|
