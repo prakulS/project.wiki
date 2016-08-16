@@ -4,7 +4,7 @@ This file list the IP address of all hosts, over which you want to install hadoo
 
 ### Ambari_hosts
 * List of hosts which will be required for installing hadoop cluster of hortanworks or BigInsights over ambari.  
-
+* By default, all services will be installed randomly on the nodes and all clients will be installed on each node. If you want to specify namenode or resource manager services explicitly on some specific node than define the optional variable for that service as shown in below table:
 |          Variable          |                                                 Description                                                 | Required |
 |:--------------------------:|:-----------------------------------------------------------------------------------------------------------:|:--------:|
 |         ODP_hadoop         | List of all nodes of hadoop cluster                                                                         | Yes      |
@@ -14,7 +14,10 @@ This file list the IP address of all hosts, over which you want to install hadoo
 | ODP_standbynamenode        | IP of the node in which you want to install standby namenode if HA_NAMENODE variable is true               | No       |
 | ODP_standbyresourcemanager | IP of the node in which you want to install standby resourcemanager if HA_RESOURCE_MANAGER variable is true | No       |
 
-* List of hosts which will be required for installing hadoop cluster of cloudera over cloudera-manager.  
+### Cloudera_hosts  
+
+* List of hosts which will be required for installing hadoop cluster of cloudera over cloudera-manager. 
+* By default, only HDFS, YARN and Zookeeper services will be installed on the nodes and all gateway will be installed on each node. If you want HDFS, YARN and Zookeeper on some specific node or need some other services over cluster than define the optional variables for that service as shown in below table: 
 
 |        Variable        |                                                                                                  Description                                                                                                  | Required |
 |:----------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------:|
