@@ -2,7 +2,7 @@
 
 This files list the global variables which are used by the playbooks. Modify this file to set the cluster configuration
 The following table will describe all the variables:
-### all.yml  
+### all file  
 
 * Common variables which will be required for playbooks  
 
@@ -59,7 +59,7 @@ The following table will describe all the variables:
 |    BI_REPO    | Base URL of BI repo, if domain is local; ex: https://ibm-open-platform.ibm.com/repos/IOP/rhel/7/x86_64/4.2.x/Updates/4.2.0.0_20160721/ |
 | BI_UTILS_REPO | Base URL of BI IOP utils repo, if domain is local; ex: https://ibm-open-platform.ibm.com/repos/IOP-UTILS/rhel/7/x86_64/1.2/             |
 
-### passwords.yml  
+### passwords.yml file  
 
 * Variables need to be changed only when you want to change default password of below variables  
 
