@@ -1,19 +1,16 @@
-# Hadoop
-These Ansible playbooks will build a Hadoop cluster of HDP, Cloudera or BigInsights flavour on Redhat6/7 and Ubuntu 14+.
-This playbook can be run on any existing or new hardware for deploying hadoop.
-
+# Hadoop Deployment Automation
+These Ansible playbooks will help to deploy hadoop cluster for Hortonworks, Cloudera and BigInsights on any number of nodes. While doing this, one don’t need to worry about the OS (as long as it is: Ubuntu, CentOS 6, CentOS 7, RedHat 6, RedHat 7) and its prerequisites. 
 
 # Requirements
 * Ansible >= 2.1.
 * Expects RHEL/CentOS 6/7 or Ubuntu 14 hosts.
 
-
 # Features
-* It install HDP and BigInsights using Ambari blueprints
-* It install Cloudera using cloudera API v10
+* Just need to define Hadoop distribution as a variable. User doesn’t need to know specifics of Cloudera, Hortonworks or BigInsights deployment information. 
+* It installs HDP and BigInsights using Ambari blueprints
+* It installs Cloudera using cloudera API v10
 * It can install HDFS and YARN HA
 * Password are encrypted using ansible-vault in group_vars/passwords.yml
-* Memory setting is scaled up according the hardware capacity
 * User can dynamically select the host for services in Cloudera
 * Configure security of cluster using custom security module in library folder
 
