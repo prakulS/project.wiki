@@ -27,6 +27,6 @@ Password for vault is: **vault**
 After installation of manager, you can see the progress of installation of hadoop component by accessing its interface.
 * for Ambari GUI: go to `<Master-ip>`:8080
 * for Cloudera GUI: go to `<Master-ip>`:7180  
-**credentials: admin/admin**
-# License
-# Author Information
+**credentials: admin/admin**  
+# License  
+# Author Information  
