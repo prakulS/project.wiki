@@ -28,3 +28,5 @@ After installation of manager, you can see the progress of installation of hadoo
 * for Ambari GUI: go to `<Master-ip>`:8080
 * for Cloudera GUI: go to `<Master-ip>`:7180  
 **credentials: admin/admin**
+# License
+# Author Information
