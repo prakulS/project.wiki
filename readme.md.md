@@ -1,4 +1,4 @@
-# Hadoop Deployment Automation
+# Hadoop Deployment Automation by Persistent (HDAP)
 These Ansible playbooks will help to deploy hadoop cluster for Hortonworks, Cloudera and BigInsights on any number of nodes. While doing this, one don’t need to worry about the OS (as long as it is: Ubuntu, CentOS 6, CentOS 7, RedHat 6, RedHat 7) and its prerequisites. 
 
 # Requirements
